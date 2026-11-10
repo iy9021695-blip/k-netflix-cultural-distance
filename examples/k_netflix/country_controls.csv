@@ -1,0 +1,7 @@
+country_iso2,year,netflix_users,netflix_users_source,netflix_users_as_of,cultural_distance,cultural_distance_source,cultural_distance_as_of,cultural_distance_method
+US,2022,100,synthetic:users,2021-12-31,0.4,synthetic:distance,2020-12-31,synthetic:example-only
+JP,2022,200,synthetic:users,2021-12-31,1.2,synthetic:distance,2020-12-31,synthetic:example-only
+ID,2022,300,synthetic:users,2021-12-31,2.1,synthetic:distance,2020-12-31,synthetic:example-only
+US,2025,100,synthetic:users,2024-12-31,0.4,synthetic:distance,2020-12-31,synthetic:example-only
+JP,2025,200,synthetic:users,2024-12-31,1.2,synthetic:distance,2020-12-31,synthetic:example-only
+ID,2025,300,synthetic:users,2024-12-31,2.1,synthetic:distance,2020-12-31,synthetic:example-only

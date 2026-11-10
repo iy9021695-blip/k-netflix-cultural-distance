@@ -1,0 +1,30 @@
+[
+  {
+    "release_year":2022.0,
+    "rows":3,
+    "entries":3.0,
+    "entry_rate":1.0,
+    "mean_similarity":0.3572715521
+  },
+  {
+    "release_year":2023.0,
+    "rows":3,
+    "entries":2.0,
+    "entry_rate":0.6666666667,
+    "mean_similarity":0.2058993081
+  },
+  {
+    "release_year":2024.0,
+    "rows":3,
+    "entries":0.0,
+    "entry_rate":0.0,
+    "mean_similarity":0.8028546969
+  },
+  {
+    "release_year":2025.0,
+    "rows":6,
+    "entries":0.0,
+    "entry_rate":0.0,
+    "mean_similarity":0.5839327474
+  }
+]

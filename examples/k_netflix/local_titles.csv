@@ -1,0 +1,10 @@
+work_id,country_iso2,local_title,verified,source
+alpha,US,Alpha US,1,synthetic:local-title
+alpha,JP,Alpha JP,1,synthetic:local-title
+alpha,ID,Alpha ID,1,synthetic:local-title
+beta,US,Beta US,1,synthetic:local-title
+beta,JP,Beta JP,1,synthetic:local-title
+beta,ID,Beta ID,1,synthetic:local-title
+gamma,US,Gamma US,1,synthetic:local-title
+gamma,JP,Gamma JP,1,synthetic:local-title
+gamma,ID,Gamma ID,1,synthetic:local-title

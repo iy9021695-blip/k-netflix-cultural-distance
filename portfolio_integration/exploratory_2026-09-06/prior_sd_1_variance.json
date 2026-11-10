@@ -1,0 +1,14 @@
+[
+  {
+    "group":"country",
+    "posterior_mean_log_sd":-0.1573109633,
+    "posterior_sd_log_sd":0.338226455,
+    "median_random_intercept_sd":0.8544383185
+  },
+  {
+    "group":"work",
+    "posterior_mean_log_sd":0.2342157158,
+    "posterior_sd_log_sd":0.2509927096,
+    "median_random_intercept_sd":1.2639171097
+  }
+]

@@ -1,0 +1,4 @@
+work_id,is_series,is_series_source,is_series_as_of,actor_recognition,actor_recognition_source,actor_recognition_as_of,director_recognition,director_recognition_source,director_recognition_as_of
+alpha,0,synthetic:franchise,2021-12-31,1,synthetic:actor,2021-12-31,0.5,synthetic:director,2021-12-31
+beta,1,synthetic:franchise,2021-12-31,2,synthetic:actor,2021-12-31,1.5,synthetic:director,2021-12-31
+gamma,0,synthetic:franchise,2021-12-31,3,synthetic:actor,2021-12-31,2.5,synthetic:director,2021-12-31

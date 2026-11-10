@@ -1,0 +1,23 @@
+[
+  {
+    "country_iso2":"DE",
+    "rows":5,
+    "entries":2.0,
+    "entry_rate":0.4,
+    "mean_similarity":0.4091514826
+  },
+  {
+    "country_iso2":"FR",
+    "rows":5,
+    "entries":2.0,
+    "entry_rate":0.4,
+    "mean_similarity":0.4342827618
+  },
+  {
+    "country_iso2":"JP",
+    "rows":5,
+    "entries":1.0,
+    "entry_rate":0.2,
+    "mean_similarity":0.6769003868
+  }
+]

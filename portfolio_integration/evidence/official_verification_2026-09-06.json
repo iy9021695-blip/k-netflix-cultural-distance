@@ -1,0 +1,838 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-09-06",
+  "status": "partial_evidence_pass_not_final_cohort",
+  "policy": {
+    "original_definition": "pending_user_choice; clear Netflix-series premieres reviewed first",
+    "original_claim_scope": "Netflix-branded scripted Korean series, not proof of legal IP ownership",
+    "population_complete": false,
+    "availability": "Only explicit worldwide text supports service-market coverage; Global webpage tag alone is insufficient.",
+    "local_titles": "Current localized catalog display only. Historical launch title not established; not promoted to regression-verified titles.",
+    "csv_inputs_modified": false
+  },
+  "works": [
+    {
+      "work_id": "tmdb-99966-s1",
+      "title": "All of Us Are Dead",
+      "season_number": 1,
+      "netflix_release_date": "2022-01-28",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/highly-anticipated-ya-zombie-series-all-of-us-are-dead-slated-for-worldwide",
+      "source_published": "2021-12-31",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-112836-s1",
+      "title": "Money Heist: Korea - Joint Economic Area",
+      "season_number": 1,
+      "netflix_release_date": "2022-06-24",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/money-heist-korea-joint-economic-area-unmasks-its-thrills-on-june-24",
+      "source_published": "2022-04-29",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-123349-s1",
+      "title": "The Sound of Magic",
+      "season_number": 1,
+      "netflix_release_date": "2022-05-06",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-sound-of-magic-main-trailer",
+      "source_published": "2022-04-22",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-135155-s1",
+      "title": "The Fabulous",
+      "season_number": 1,
+      "netflix_release_date": "2022-12-23",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/korean-netflix-year-end-slate-2022",
+      "source_published": "2022-12-15",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-136283-s1",
+      "title": "The Glory",
+      "season_number": 1,
+      "netflix_release_date": "2022-12-30",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/korean-netflix-year-end-slate-2022",
+      "source_published": "2022-12-15",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": "Season 1 starts with Part 1 on 2022-12-30, not Part 2 on 2023-03-10."
+    },
+    {
+      "work_id": "tmdb-127529-s1",
+      "title": "Bloodhounds",
+      "season_number": 1,
+      "netflix_release_date": "2023-06-09",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/bloodhounds-trailer",
+      "source_published": "2023-05-26",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-137040-s1",
+      "title": "Black Knight",
+      "season_number": 1,
+      "netflix_release_date": "2023-05-12",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-one-hope-to-overturn-the-world-main-trailer-for-black-knight-finally",
+      "source_published": "2023-04-27",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-156888-s1",
+      "title": "Mask Girl",
+      "season_number": 1,
+      "netflix_release_date": "2023-08-18",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/mask-girl-posters-trailer",
+      "source_published": "2023-08-03",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-194797-s1",
+      "title": "Doona!",
+      "season_number": 1,
+      "netflix_release_date": "2023-10-20",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/doona-set-to-ignite-hearts-worldwide-on-october-20",
+      "source_published": "2023-09-21",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-196474-s1",
+      "title": "A Time Called You",
+      "season_number": 1,
+      "netflix_release_date": "2023-09-08",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/a-time-called-you-teaser",
+      "source_published": "2023-08-10",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-205319-s1",
+      "title": "Daily Dose of Sunshine",
+      "season_number": 1,
+      "netflix_release_date": "2023-11-03",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/delight-in-a-daily-dose-of-sunshine-and-other-korean-titles-this-november",
+      "source_published": "2023-11-03",
+      "date_evidence": "official_launch_day_report",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-135238-s1",
+      "title": "Gyeongseong Creature",
+      "season_number": 1,
+      "netflix_release_date": "2023-12-22",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-wait-is-over-gyeongseong-creature-starring-park-seo-jun-and-han-so-hee",
+      "source_published": "2023-11-11",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": "Season 1 Part 1 starts 2023-12-22; Part 2 on 2024-01-05 is not another series premiere."
+    },
+    {
+      "work_id": "tmdb-202783-s1",
+      "title": "A Killer Paradox",
+      "season_number": 1,
+      "netflix_release_date": "2024-02-09",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/a-killer-paradox-premieres-february-9",
+      "source_published": "2024-01-11",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-206686-s1",
+      "title": "Chicken Nugget",
+      "season_number": 1,
+      "netflix_release_date": "2024-03-15",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/chicken-nugget-teaser-ka-trailer-debut",
+      "source_published": "2024-02-15",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-208825-s1",
+      "title": "Parasyte: The Grey",
+      "season_number": 1,
+      "netflix_release_date": "2024-04-05",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/parasyte-the-grey-premieres-april-5",
+      "source_published": "2024-02-28",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-139547-s1",
+      "title": "Goodbye Earth",
+      "season_number": 1,
+      "netflix_release_date": "2024-04-26",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/goodbye-earth-main-trailer-debut",
+      "source_published": "2024-04-12",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-156484-s1",
+      "title": "The 8 Show",
+      "season_number": 1,
+      "netflix_release_date": "2024-05-17",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-8-show-da-launch-asset",
+      "source_published": "2024-04-12",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-226527-s1",
+      "title": "Hierarchy",
+      "season_number": 1,
+      "netflix_release_date": "2024-06-07",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/hierarchy-teaser",
+      "source_published": "2024-05-16",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-223329-s1",
+      "title": "The Whirlwind",
+      "season_number": 1,
+      "netflix_release_date": "2024-06-28",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-whirlwind-date-announcement-teaser",
+      "source_published": "2024-05-30",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-219652-s1",
+      "title": "The Frog",
+      "season_number": 1,
+      "netflix_release_date": "2024-08-23",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-frog-teaser",
+      "source_published": "2024-07-26",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-230777-s1",
+      "title": "The Trunk",
+      "season_number": 1,
+      "netflix_release_date": "2024-11-29",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-trunk-teaser-trailer",
+      "source_published": "2024-10-30",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-217553-s1",
+      "title": "The Trauma Code: Heroes on Call",
+      "season_number": 1,
+      "netflix_release_date": "2025-01-24",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-trauma-code-heroes-on-call-premieres-january-24",
+      "source_published": "2025-01-07",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-243964-s1",
+      "title": "Melo Movie",
+      "season_number": 1,
+      "netflix_release_date": "2025-02-14",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/melo-movie-premieres-february-14",
+      "source_published": "2025-01-31",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-219246-s1",
+      "title": "When Life Gives You Tangerines",
+      "season_number": 1,
+      "netflix_release_date": "2025-03-07",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/when-life-gives-you-tangerines-premieres-march-7",
+      "source_published": "2025-01-23",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": "First installment premiere; do not assume all episodes released on this date."
+    },
+    {
+      "work_id": "tmdb-233686-s1",
+      "title": "Karma",
+      "season_number": 1,
+      "netflix_release_date": "2025-04-04",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/karma-premieres-april-4",
+      "source_published": "2025-03-04",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-224819-s1",
+      "title": "Dear Hongrang",
+      "season_number": 1,
+      "netflix_release_date": "2025-05-16",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/dear-hongrang-premieres-may-16",
+      "source_published": "2025-04-17",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-232766-s1",
+      "title": "Mercy for None",
+      "season_number": 1,
+      "netflix_release_date": "2025-06-06",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/mercy-for-none-teaser",
+      "source_published": "2025-05-09",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-238084-s1",
+      "title": "Trigger",
+      "season_number": 1,
+      "netflix_release_date": "2025-07-25",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/trigger-premieres-july-25?pubDate=20250627",
+      "source_published": "2025-06-25",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-229958-s1",
+      "title": "Aema",
+      "season_number": 1,
+      "netflix_release_date": "2025-08-22",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/aema-premieres-august-22",
+      "source_published": "2025-07-24",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-224414-s1",
+      "title": "You and Everything Else",
+      "season_number": 1,
+      "netflix_release_date": "2025-09-12",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/you-and-everything-else-premieres-september-12",
+      "source_published": "2025-08-12",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-228689-s1",
+      "title": "Genie, Make a Wish",
+      "season_number": 1,
+      "netflix_release_date": "2025-10-03",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/genie-make-a-wish-premieres-october-3",
+      "source_published": "2025-08-20",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-271885-s1",
+      "title": "As You Stood By",
+      "season_number": 1,
+      "netflix_release_date": "2025-11-07",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/news/as-you-stood-by-november-7",
+      "source_published": "2025-09-05",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-209110-s1",
+      "title": "The Price of Confession",
+      "season_number": 1,
+      "netflix_release_date": "2025-12-05",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/the-price-of-confession-december-5",
+      "source_published": "2025-11-06",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    },
+    {
+      "work_id": "tmdb-238458-s1",
+      "title": "Cashero",
+      "season_number": 1,
+      "netflix_release_date": "2025-12-26",
+      "is_netflix_original": 1,
+      "is_korean_drama": 1,
+      "source": "https://about.netflix.com/en/news/cashero-premieres-december-26",
+      "source_published": "2025-12-01",
+      "date_evidence": "official_premiere_announcement",
+      "eligibility_basis": "Publisher identifies this scripted Korean series as its Netflix series / exclusive premiere; production-vs-license policy is not yet finalized.",
+      "availability_scope": "",
+      "note": ""
+    }
+  ],
+  "global_release_evidence": [
+    {
+      "work_id": "tmdb-99966-s1",
+      "source": "https://about.netflix.com/en/news/highly-anticipated-ya-zombie-series-all-of-us-are-dead-slated-for-worldwide",
+      "note": "Worldwide release stated in announcement headline.",
+      "scope": "worldwide_netflix_service_markets",
+      "withheld_countries": [
+        "RU"
+      ],
+      "withheld_reason": "Historical service coverage not adjudicated in this pass; do not infer unavailability for January 2022."
+    },
+    {
+      "work_id": "tmdb-137040-s1",
+      "source": "https://about.netflix.com/en/news/the-one-hope-to-overturn-the-world-main-trailer-for-black-knight-finally",
+      "note": "Body explicitly states worldwide availability on May 12.",
+      "scope": "worldwide_netflix_service_markets",
+      "withheld_countries": [
+        "RU"
+      ],
+      "withheld_reason": "Historical service coverage not adjudicated in this pass; do not infer unavailability for January 2022."
+    },
+    {
+      "work_id": "tmdb-202783-s1",
+      "source": "https://about.netflix.com/en/news/the-main-trailer-of-a-killer-paradox",
+      "note": "Body explicitly states global release on February 9.",
+      "scope": "worldwide_netflix_service_markets",
+      "withheld_countries": [
+        "RU"
+      ],
+      "withheld_reason": "Historical service coverage not adjudicated in this pass; do not infer unavailability for January 2022."
+    },
+    {
+      "work_id": "tmdb-238084-s1",
+      "source": "https://about.netflix.com/en/news/trigger-premieres-july-25?pubDate=20250627",
+      "note": "Body explicitly states global premiere on July 25.",
+      "scope": "worldwide_netflix_service_markets",
+      "withheld_countries": [
+        "RU"
+      ],
+      "withheld_reason": "Historical service coverage not adjudicated in this pass; do not infer unavailability for January 2022."
+    },
+    {
+      "work_id": "tmdb-228689-s1",
+      "source": "https://about.netflix.com/en/news/genie-make-a-wish-premieres-october-3",
+      "note": "Body explicitly states global premiere on October 3.",
+      "scope": "worldwide_netflix_service_markets",
+      "withheld_countries": [
+        "RU"
+      ],
+      "withheld_reason": "Historical service coverage not adjudicated in this pass; do not infer unavailability for January 2022."
+    }
+  ],
+  "chart_mappings": [
+    {
+      "work_id": "tmdb-99966-s1",
+      "show_title": "All of Us Are Dead",
+      "season_title": "All of Us Are Dead: Season 1",
+      "source": "https://about.netflix.com/en/news/highly-anticipated-ya-zombie-series-all-of-us-are-dead-slated-for-worldwide ; local:data/charts_tv.csv",
+      "note": "Exact show title and first-season/limited-series label manually compared with raw chart spelling; no fuzzy or follow-up-season mapping."
+    },
+    {
+      "work_id": "tmdb-137040-s1",
+      "show_title": "Black Knight",
+      "season_title": "Black Knight: Season 1",
+      "source": "https://about.netflix.com/en/news/the-one-hope-to-overturn-the-world-main-trailer-for-black-knight-finally ; local:data/charts_tv.csv",
+      "note": "Exact show title and first-season/limited-series label manually compared with raw chart spelling; no fuzzy or follow-up-season mapping."
+    },
+    {
+      "work_id": "tmdb-202783-s1",
+      "show_title": "A Killer Paradox",
+      "season_title": "A Killer Paradox: Season 1",
+      "source": "https://about.netflix.com/en/news/the-main-trailer-of-a-killer-paradox ; local:data/charts_tv.csv",
+      "note": "Exact show title and first-season/limited-series label manually compared with raw chart spelling; no fuzzy or follow-up-season mapping."
+    },
+    {
+      "work_id": "tmdb-238084-s1",
+      "show_title": "Trigger",
+      "season_title": "Trigger: Limited Series",
+      "source": "https://about.netflix.com/en/news/trigger-premieres-july-25?pubDate=20250627 ; local:data/charts_tv.csv",
+      "note": "Exact show title and first-season/limited-series label manually compared with raw chart spelling; no fuzzy or follow-up-season mapping."
+    },
+    {
+      "work_id": "tmdb-228689-s1",
+      "show_title": "Genie, Make a Wish",
+      "season_title": "Genie, Make a Wish: Season 1",
+      "source": "https://about.netflix.com/en/news/genie-make-a-wish-premieres-october-3 ; local:data/charts_tv.csv",
+      "note": "Exact show title and first-season/limited-series label manually compared with raw chart spelling; no fuzzy or follow-up-season mapping."
+    }
+  ],
+  "current_local_titles": [
+    {
+      "work_id": "tmdb-99966-s1",
+      "netflix_id": "81237994",
+      "country_iso2": "JP",
+      "local_title": "今、私たちの学校は...",
+      "source": "https://www.netflix.com/jp/title/81237994",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-99966-s1",
+      "netflix_id": "81237994",
+      "country_iso2": "FR",
+      "local_title": "All of Us Are Dead",
+      "source": "https://www.netflix.com/fr/title/81237994",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-99966-s1",
+      "netflix_id": "81237994",
+      "country_iso2": "DE",
+      "local_title": "All of Us Are Dead",
+      "source": "https://www.netflix.com/de/title/81237994",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-137040-s1",
+      "netflix_id": "81195027",
+      "country_iso2": "JP",
+      "local_title": "配達人 ～終末の救世主～",
+      "source": "https://www.netflix.com/jp/title/81195027",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-137040-s1",
+      "netflix_id": "81195027",
+      "country_iso2": "FR",
+      "local_title": "Black Knight",
+      "source": "https://www.netflix.com/fr/title/81195027",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-137040-s1",
+      "netflix_id": "81195027",
+      "country_iso2": "DE",
+      "local_title": "Black Knight",
+      "source": "https://www.netflix.com/de/title/81195027",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-202783-s1",
+      "netflix_id": "81607354",
+      "country_iso2": "JP",
+      "local_title": "殺人者のパラドックス",
+      "source": "https://www.netflix.com/jp/title/81607354",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-202783-s1",
+      "netflix_id": "81607354",
+      "country_iso2": "FR",
+      "local_title": "A Killer Paradox",
+      "source": "https://www.netflix.com/fr/title/81607354",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-202783-s1",
+      "netflix_id": "81607354",
+      "country_iso2": "DE",
+      "local_title": "A Killer Paradox",
+      "source": "https://www.netflix.com/de/title/81607354",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-238084-s1",
+      "netflix_id": "81696655",
+      "country_iso2": "JP",
+      "local_title": "トリガー",
+      "source": "https://www.netflix.com/jp/title/81696655",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-238084-s1",
+      "netflix_id": "81696655",
+      "country_iso2": "FR",
+      "local_title": "Sur la gâchette",
+      "source": "https://www.netflix.com/fr/title/81696655",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-238084-s1",
+      "netflix_id": "81696655",
+      "country_iso2": "DE",
+      "local_title": "Trigger",
+      "source": "https://www.netflix.com/de/title/81696655",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-228689-s1",
+      "netflix_id": "81748484",
+      "country_iso2": "JP",
+      "local_title": "魔法のランプにお願い",
+      "source": "https://www.netflix.com/jp/title/81748484",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-228689-s1",
+      "netflix_id": "81748484",
+      "country_iso2": "FR",
+      "local_title": "Des vœux pour un génie",
+      "source": "https://www.netflix.com/fr/title/81748484",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    },
+    {
+      "work_id": "tmdb-228689-s1",
+      "netflix_id": "81748484",
+      "country_iso2": "DE",
+      "local_title": "Genie, Make a Wish",
+      "source": "https://www.netflix.com/de/title/81748484",
+      "observed_on": "2026-09-06",
+      "current_display_verified": true,
+      "historical_launch_verified": false
+    }
+  ],
+  "exclusions": [
+    {
+      "work_id": "tmdb-256355-s1",
+      "is_korean_drama": 0,
+      "reason": "unscripted/reality, outside scripted-drama design",
+      "source": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+    },
+    {
+      "work_id": "tmdb-288912-s1",
+      "is_korean_drama": 0,
+      "reason": "unscripted/reality, outside scripted-drama design",
+      "source": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+    },
+    {
+      "work_id": "tmdb-298698-s1",
+      "is_korean_drama": 0,
+      "reason": "unscripted/reality, outside scripted-drama design",
+      "source": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+    },
+    {
+      "work_id": "tmdb-293613-s1",
+      "is_korean_drama": 0,
+      "reason": "unscripted/reality, outside scripted-drama design",
+      "source": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+    },
+    {
+      "work_id": "tmdb-245684-s1",
+      "is_korean_drama": 0,
+      "reason": "unscripted/reality, outside scripted-drama design",
+      "source": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+    },
+    {
+      "work_id": "tmdb-214582-s1",
+      "is_korean_drama": 0,
+      "reason": "unscripted/reality, outside scripted-drama design",
+      "source": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+    },
+    {
+      "work_id": "tmdb-290682-s1",
+      "is_korean_drama": 0,
+      "reason": "documentary, outside scripted-drama design",
+      "source": "https://about.netflix.com/en/news/next-on-netflix-korea-2025"
+    },
+    {
+      "work_id": "tmdb-240114-s1",
+      "is_korean_drama": 0,
+      "reason": "unscripted entertainment, outside scripted-drama design",
+      "source": "https://about.netflix.com/ko/news/agents-of-mystery-season-two-announcement"
+    },
+    {
+      "work_id": "tmdb-226907-s1",
+      "is_korean_drama": 0,
+      "reason": "reality combat survival show, outside scripted-drama design",
+      "source": "https://about.netflix.com/en/news/5-new-must-watch-korean-series"
+    },
+    {
+      "work_id": "tmdb-210942-s1",
+      "is_korean_drama": 0,
+      "reason": "animated series, outside live-action-drama design",
+      "source": "https://about.netflix.com/en/news/tudum-recap-from-japan-2022"
+    }
+  ],
+  "pending_cases": [
+    {
+      "work_id": "tmdb-136368-s1",
+      "candidate_netflix_release_date": "2023-09-22",
+      "source": "https://newsroom.kakaoent.com/news/kakao-entertainment-enthralls-the-audience-with-netflix-series-song-of-the-bandits-and-disney-original-the-worst-of-evil/",
+      "note": "Producer corroborates release and scripted drama. Netflix Original commissioning/distribution category still to adjudicate."
+    },
+    {
+      "work_id": "tmdb-295389-s1",
+      "source": "https://about.netflix.com/en/news/solo-leveling-announcement",
+      "note": "2025-07-09 announcement describes upcoming live-action adaptation, not a released 2022–2025 series. Possible anime/live-action identity collision in legacy chart match. Keep release and outcome unknown."
+    },
+    {
+      "work_id": "tmdb-200709-s1",
+      "note": "Legacy 2022 date is not verified Netflix debut. Class 1 vs Class 2 and prior-platform release need sources; no date copied."
+    },
+    {
+      "work_id": "tmdb-133678-s1",
+      "note": "Production/original-versus-exclusive-license category awaits cohort policy and source check."
+    },
+    {
+      "work_id": "tmdb-136369-s1",
+      "note": "Production/original-versus-exclusive-license category awaits cohort policy and source check."
+    },
+    {
+      "work_id": "tmdb-210107-s1",
+      "note": "Production/original-versus-exclusive-license category awaits cohort policy and source check."
+    }
+  ],
+  "country_notes": [
+    {
+      "country_iso2": "RU",
+      "source": "https://help.netflix.com/en/node/14164",
+      "note": "Current help page lists Russia as unavailable. It does not establish the historical cutoff; RU historical availability is left unknown."
+    }
+  ],
+  "remaining": [
+    "Verify all remaining candidates and find titles missing from chart-hit legacy population.",
+    "Adjudicate production-original versus exclusive-licensed series definition.",
+    "Expand historical availability and exact chart mappings beyond five works.",
+    "Find launch-period country-localized titles; current catalog evidence is not automatically historical evidence.",
+    "Define and source pre-release country user counts, franchise, actor and director recognition.",
+    "Verify Hofstede reference dates."
+  ]
+}

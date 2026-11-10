@@ -1,0 +1,34 @@
+[
+  {
+    "term":"Intercept",
+    "posterior_mean_log_odds":-3.0807556587,
+    "posterior_sd":0.984698326,
+    "approx_95_low":-5.0107643777,
+    "approx_95_high":-1.1507469396,
+    "odds_ratio_at_posterior_mean":0.0459245403
+  },
+  {
+    "term":"title_similarity_score_z",
+    "posterior_mean_log_odds":-3.9769954795,
+    "posterior_sd":1.0248354679,
+    "approx_95_low":-5.9856729966,
+    "approx_95_high":-1.9683179625,
+    "odds_ratio_at_posterior_mean":0.0187418651
+  },
+  {
+    "term":"cultural_distance_z",
+    "posterior_mean_log_odds":1.0031518107,
+    "posterior_sd":1.0024716138,
+    "approx_95_low":-0.9616925523,
+    "approx_95_high":2.9679961736,
+    "odds_ratio_at_posterior_mean":2.7268628539
+  },
+  {
+    "term":"title_similarity_score_z:cultural_distance_z",
+    "posterior_mean_log_odds":2.9159609339,
+    "posterior_sd":1.0814692208,
+    "approx_95_low":0.7962812611,
+    "approx_95_high":5.0356406067,
+    "odds_ratio_at_posterior_mean":18.4665490117
+  }
+]

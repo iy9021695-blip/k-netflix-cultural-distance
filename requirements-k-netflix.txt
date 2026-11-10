@@ -1,0 +1,8 @@
+pandas>=2.2,<4
+numpy>=1.26,<3
+requests>=2.31,<3
+openpyxl>=3.1,<4
+# Optional features (imported only when requested):
+sentence-transformers>=3,<7
+openai>=1.68,<4
+statsmodels>=0.14,<0.16

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# 원본 데이터와 큰 파생 데이터 (data/README.md 참고)
+/data/*
+!/data/README.md
+portfolio_integration/data/*
+!portfolio_integration/data/master_review.csv
+*.xlsx
+!examples/k_netflix/demo_panel.xlsx
+
+# 실행 결과
+results/
+portfolio_integration_*/
+/demo_panel.xlsx
+
+# 비밀값
+.env

@@ -1,0 +1,32 @@
+[
+  {
+    "work_id":"tmdb-99966-s1",
+    "show_title":"All of Us Are Dead",
+    "season_title":"All of Us Are Dead: Season 1",
+    "source":"https:\/\/about.netflix.com\/en\/news\/highly-anticipated-ya-zombie-series-all-of-us-are-dead-slated-for-worldwide ; local:data\/charts_tv.csv"
+  },
+  {
+    "work_id":"tmdb-137040-s1",
+    "show_title":"Black Knight",
+    "season_title":"Black Knight: Season 1",
+    "source":"https:\/\/about.netflix.com\/en\/news\/the-one-hope-to-overturn-the-world-main-trailer-for-black-knight-finally ; local:data\/charts_tv.csv"
+  },
+  {
+    "work_id":"tmdb-202783-s1",
+    "show_title":"A Killer Paradox",
+    "season_title":"A Killer Paradox: Season 1",
+    "source":"https:\/\/about.netflix.com\/en\/news\/the-main-trailer-of-a-killer-paradox ; local:data\/charts_tv.csv"
+  },
+  {
+    "work_id":"tmdb-238084-s1",
+    "show_title":"Trigger",
+    "season_title":"Trigger: Limited Series",
+    "source":"https:\/\/about.netflix.com\/en\/news\/trigger-premieres-july-25?pubDate=20250627 ; local:data\/charts_tv.csv"
+  },
+  {
+    "work_id":"tmdb-228689-s1",
+    "show_title":"Genie, Make a Wish",
+    "season_title":"Genie, Make a Wish: Season 1",
+    "source":"https:\/\/about.netflix.com\/en\/news\/genie-make-a-wish-premieres-october-3 ; local:data\/charts_tv.csv"
+  }
+]

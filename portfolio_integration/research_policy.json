@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "decided_on": "2026-09-06",
+  "original_definition": "netflix_commissioned_or_planned_original_only",
+  "user_decision": "넷플릭스 제작·기획 오리지널만, 탐색적 분석부터",
+  "exclude_exclusive_license_only": true,
+  "sample_unit": "series_first_season",
+  "year_start": 2022,
+  "year_end": 2025,
+  "analysis_stage": "exploratory_not_confirmatory",
+  "controls": [],
+  "title_measurement": "Current official country-localized display as exploratory proxy; not launch-period verified",
+  "cultural_distance_measurement": "Existing Hofstede distance as time-invariant exploratory proxy; reference date unresolved",
+  "strict_reviewed_works": [
+    {"work_id": "tmdb-99966-s1", "source": "https://about.netflix.com/en/news/netflix-confirms-casting-for-korean-high-school-zombie-series-all-of-us-are-dead", "source_type": "official_original_series_casting_announcement", "note": "Netflix announces its upcoming original Korean series."},
+    {"work_id": "tmdb-137040-s1", "source": "https://about.netflix.com/en/news/netflix-confirms-production-of-black-knight-kim-woo-bin-returns", "source_type": "official_production_confirmation", "note": "Netflix confirms production, not simply acquisition for a regional catalog."},
+    {"work_id": "tmdb-202783-s1", "source": "https://www.newsis.com/view/NISX20220819_0001984174", "source_type": "contemporaneous_news_report_of_netflix_production_confirmation", "note": "2022-08-19 report explicitly attributes production confirmation to Netflix. This supporting commissioning source is secondary; official release evidence is in the previous ledger."},
+    {"work_id": "tmdb-238084-s1", "source": "https://about.netflix.com/ko/news/trigger-announcement", "source_type": "official_production_confirmation", "note": "Netflix confirms production of the Kim Nam-gil/Kim Young-kwang series; not the unrelated Disney+ title."},
+    {"work_id": "tmdb-228689-s1", "source": "https://about.netflix.com/en/news/all-the-love-you-wish-for-wt-cast", "source_type": "official_production_confirmation_working_title", "identity_source": "https://about.netflix.com/en/news/genie-make-a-wish-premieres-october-3", "note": "Working title All the Love You Wish For linked to Genie, Make a Wish by Korean title, writer, cast and characters."}
+  ],
+  "population_complete": false,
+  "notes": ["The remaining candidates have not all been adjudicated under this stricter policy.", "The original CSV review flags and historical-title verification flags remain unchanged.", "No causal claim or final hypothesis decision from this exploratory convenience sample."]
+}

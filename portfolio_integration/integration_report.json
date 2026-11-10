@@ -1,0 +1,64 @@
+{
+  "integration_status": "prepared_for_review",
+  "source_root": "<source>/",
+  "output_root": "portfolio_integration",
+  "year_start": 2022,
+  "year_end": 2025,
+  "sample_unit": "series_first_season",
+  "raw_chart_rows": 439660,
+  "tv_chart_rows": 219830,
+  "countries": 94,
+  "source_snapshot_rows": 6265,
+  "deduplicated_legacy_observations": 2675,
+  "candidate_series": 76,
+  "season_labels": 82,
+  "unresolved_season_labels": 4,
+  "review_panel_rows": 7144,
+  "verified_eligible_series": 0,
+  "country_title_candidates": 802,
+  "title_review_issues": 1578,
+  "culture_matched_countries": 70,
+  "culture_match_statuses": {
+    "exact": 66,
+    "unmatched": 20,
+    "alias": 4,
+    "territory_proxy_excluded": 4
+  },
+  "culture_reference_comparison_count": 73,
+  "culture_max_difference": 8.881784197001252e-16,
+  "culture_calculation": {
+    "variance": {
+      "pdi": 422.16117593228097,
+      "idv": 484.9979409746053,
+      "mas": 361.987645847632,
+      "uai": 466.03397391901166,
+      "ltowvs": 608.7116541363383,
+      "ivr": 538.3169687084896
+    },
+    "variance_country_counts": {
+      "pdi": 94,
+      "idv": 94,
+      "mas": 94,
+      "uai": 94,
+      "ltowvs": 94,
+      "ivr": 94
+    },
+    "reference": "South Korea",
+    "allow_territory_proxy": false
+  },
+  "chart_week_min": "2021-07-04 00:00:00",
+  "chart_week_max": "2026-01-04 00:00:00",
+  "unavailable_files": [
+    "AI Nuance in Translation.pptx"
+  ],
+  "rscript_available": false,
+  "remaining_inputs": [
+    "Original/drama eligibility and Netflix release evidence",
+    "complete master including titles absent from legacy chart hits",
+    "country availability",
+    "local title verification",
+    "country Netflix users",
+    "Hofstede measurement reference date",
+    "series/franchise and pre-release actor/director recognition"
+  ]
+}

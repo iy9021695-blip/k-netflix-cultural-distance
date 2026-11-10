@@ -1,0 +1,14 @@
+{
+  "source_root": "<source>/",
+  "year_start": 2022,
+  "year_end": 2025,
+  "input": "data/charts_tv.csv",
+  "master": "data/master_review.csv",
+  "aliases": "data/aliases_review.csv",
+  "countries": "data/countries.csv",
+  "local_titles": "data/local_titles_review.csv",
+  "country_controls": "data/country_controls_review.csv",
+  "work_controls": "data/work_controls_review.csv",
+  "availability": "data/availability_review.csv",
+  "output": "results/research_panel.csv"
+}

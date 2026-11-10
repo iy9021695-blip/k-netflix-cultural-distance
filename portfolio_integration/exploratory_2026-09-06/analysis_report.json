@@ -1,0 +1,205 @@
+{
+  "status": "exploratory_models_fitted",
+  "rows": 15,
+  "works": 5,
+  "countries": [
+    "DE",
+    "FR",
+    "JP"
+  ],
+  "entries": 5,
+  "nonentries": 10,
+  "policy": {
+    "schema_version": 1,
+    "decided_on": "2026-09-06",
+    "original_definition": "netflix_commissioned_or_planned_original_only",
+    "user_decision": "넷플릭스 제작·기획 오리지널만, 탐색적 분석부터",
+    "exclude_exclusive_license_only": true,
+    "sample_unit": "series_first_season",
+    "year_start": 2022,
+    "year_end": 2025,
+    "analysis_stage": "exploratory_not_confirmatory",
+    "controls": [],
+    "title_measurement": "Current official country-localized display as exploratory proxy; not launch-period verified",
+    "cultural_distance_measurement": "Existing Hofstede distance as time-invariant exploratory proxy; reference date unresolved",
+    "strict_reviewed_works": [
+      {
+        "work_id": "tmdb-99966-s1",
+        "source": "https://about.netflix.com/en/news/netflix-confirms-casting-for-korean-high-school-zombie-series-all-of-us-are-dead",
+        "source_type": "official_original_series_casting_announcement",
+        "note": "Netflix announces its upcoming original Korean series."
+      },
+      {
+        "work_id": "tmdb-137040-s1",
+        "source": "https://about.netflix.com/en/news/netflix-confirms-production-of-black-knight-kim-woo-bin-returns",
+        "source_type": "official_production_confirmation",
+        "note": "Netflix confirms production, not simply acquisition for a regional catalog."
+      },
+      {
+        "work_id": "tmdb-202783-s1",
+        "source": "https://www.newsis.com/view/NISX20220819_0001984174",
+        "source_type": "contemporaneous_news_report_of_netflix_production_confirmation",
+        "note": "2022-08-19 report explicitly attributes production confirmation to Netflix. This supporting commissioning source is secondary; official release evidence is in the previous ledger."
+      },
+      {
+        "work_id": "tmdb-238084-s1",
+        "source": "https://about.netflix.com/ko/news/trigger-announcement",
+        "source_type": "official_production_confirmation",
+        "note": "Netflix confirms production of the Kim Nam-gil/Kim Young-kwang series; not the unrelated Disney+ title."
+      },
+      {
+        "work_id": "tmdb-228689-s1",
+        "source": "https://about.netflix.com/en/news/all-the-love-you-wish-for-wt-cast",
+        "source_type": "official_production_confirmation_working_title",
+        "identity_source": "https://about.netflix.com/en/news/genie-make-a-wish-premieres-october-3",
+        "note": "Working title All the Love You Wish For linked to Genie, Make a Wish by Korean title, writer, cast and characters."
+      }
+    ],
+    "population_complete": false,
+    "notes": [
+      "The remaining candidates have not all been adjudicated under this stricter policy.",
+      "The original CSV review flags and historical-title verification flags remain unchanged.",
+      "No causal claim or final hypothesis decision from this exploratory convenience sample."
+    ]
+  },
+  "embedding": {
+    "model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "device": "cpu",
+    "network_used": false,
+    "unique_titles": 17
+  },
+  "versions": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.5",
+    "statsmodels": "0.15.0",
+    "sentence-transformers": "6.0.1",
+    "torch": "2.13.0+cpu"
+  },
+  "input_sha256": {
+    "portfolio_integration\\verification_run_2026-09-06\\first_week_panel.json": "9dc5a731ccde6ea6acc904935f64baa1999cd8e23bf2866c2bba4fb54fe9e1fc",
+    "portfolio_integration\\research_policy.json": "fa87efecedd557a5784d445bbb4bd00990bb1c488b890d625322cae458154b31"
+  },
+  "models": {
+    "main_no_controls": {
+      "model_status": "converged",
+      "model_formula": "first_week_top10 ~ title_similarity_score_z * cultural_distance_z",
+      "model_method": "Bayesian binomial GLMM, mean-field variational Bayes",
+      "model_random_effects": "crossed country and TMDB series intercepts",
+      "model_rows": 15,
+      "model_dropped_rows": 0,
+      "model_excluded_unverified_titles": 0,
+      "model_dropped_constant_controls": [],
+      "model_standardization": {
+        "title_similarity_score": {
+          "mean": 0.506778210401535,
+          "sd_population": 0.2717977690886679
+        },
+        "cultural_distance": {
+          "mean": 1.6556290172333337,
+          "sd_population": 0.14904253942779155
+        }
+      },
+      "model_prior": {
+        "fixed_effect_sd": 2,
+        "log_random_sd_prior_sd": 0.5
+      },
+      "model_year_effects_requested": false,
+      "model_interval_note": "Normal approximation to VB posterior, not frequentist confidence intervals",
+      "interpretation": "association, not causal effects"
+    },
+    "year_sensitivity": {
+      "model_status": "converged",
+      "model_formula": "first_week_top10 ~ title_similarity_score_z * cultural_distance_z + C(release_year)",
+      "model_method": "Bayesian binomial GLMM, mean-field variational Bayes",
+      "model_random_effects": "crossed country and TMDB series intercepts",
+      "model_rows": 15,
+      "model_dropped_rows": 0,
+      "model_excluded_unverified_titles": 0,
+      "model_dropped_constant_controls": [],
+      "model_standardization": {
+        "title_similarity_score": {
+          "mean": 0.506778210401535,
+          "sd_population": 0.2717977690886679
+        },
+        "cultural_distance": {
+          "mean": 1.6556290172333337,
+          "sd_population": 0.14904253942779155
+        }
+      },
+      "model_prior": {
+        "fixed_effect_sd": 2,
+        "log_random_sd_prior_sd": 0.5
+      },
+      "model_year_effects_requested": true,
+      "model_interval_note": "Normal approximation to VB posterior, not frequentist confidence intervals",
+      "interpretation": "association, not causal effects"
+    },
+    "prior_sd_1": {
+      "model_status": "converged",
+      "model_formula": "first_week_top10 ~ title_similarity_score_z * cultural_distance_z",
+      "model_method": "Bayesian binomial GLMM, mean-field variational Bayes",
+      "model_random_effects": "crossed country and TMDB series intercepts",
+      "model_rows": 15,
+      "model_dropped_rows": 0,
+      "model_excluded_unverified_titles": 0,
+      "model_dropped_constant_controls": [],
+      "model_standardization": {
+        "title_similarity_score": {
+          "mean": 0.506778210401535,
+          "sd_population": 0.2717977690886679
+        },
+        "cultural_distance": {
+          "mean": 1.6556290172333337,
+          "sd_population": 0.14904253942779155
+        }
+      },
+      "model_prior": {
+        "fixed_effect_sd": 1,
+        "log_random_sd_prior_sd": 0.5
+      },
+      "model_year_effects_requested": false,
+      "model_interval_note": "Normal approximation to VB posterior, not frequentist confidence intervals",
+      "interpretation": "association, not causal effects"
+    },
+    "prior_sd_4": {
+      "model_status": "converged",
+      "model_formula": "first_week_top10 ~ title_similarity_score_z * cultural_distance_z",
+      "model_method": "Bayesian binomial GLMM, mean-field variational Bayes",
+      "model_random_effects": "crossed country and TMDB series intercepts",
+      "model_rows": 15,
+      "model_dropped_rows": 0,
+      "model_excluded_unverified_titles": 0,
+      "model_dropped_constant_controls": [],
+      "model_standardization": {
+        "title_similarity_score": {
+          "mean": 0.506778210401535,
+          "sd_population": 0.2717977690886679
+        },
+        "cultural_distance": {
+          "mean": 1.6556290172333337,
+          "sd_population": 0.14904253942779155
+        }
+      },
+      "model_prior": {
+        "fixed_effect_sd": 4,
+        "log_random_sd_prior_sd": 0.5
+      },
+      "model_year_effects_requested": false,
+      "model_interval_note": "Normal approximation to VB posterior, not frequentist confidence intervals",
+      "interpretation": "association, not causal effects"
+    }
+  },
+  "limitations": [
+    "Convenience sample of only five series and three countries; not the 2022–2025 population.",
+    "Current country title (observed 2026-09-06) is a proxy, not verified release-period title.",
+    "Cultural distance is a fixed-country exploratory proxy with unresolved reference date.",
+    "Country Netflix users, franchise, actor/director recognition and exposure controls omitted by user choice.",
+    "Only three country groups and five work groups: random-effect variances and interaction are weakly informed.",
+    "Release-year cells include all-success/all-failure groups; year-adjusted coefficients can be dominated by priors.",
+    "Bayesian VB posterior normal intervals are not frequentist confidence intervals or p-values.",
+    "World release announcements are applied to country availability; individual historical catalog snapshots not independently verified.",
+    "No causal or final hypothesis conclusions; no inferential power calculation or multiple-testing claim."
+  ],
+  "method_source": "https://www.statsmodels.org/stable/generated/statsmodels.genmod.bayes_mixed_glm.BinomialBayesMixedGLM.html"
+}

@@ -1,0 +1,184 @@
+{
+  "status": "partial_verification_not_final_research",
+  "checked_on": "2026-09-06",
+  "original_definition": "pending_user_choice; clear Netflix-series premieres reviewed first",
+  "original_candidate_count": 76,
+  "metadata_eligible_works": 34,
+  "verified_non_drama_exclusions": 10,
+  "other_unresolved_candidates": 32,
+  "panel_rows": 3196,
+  "availability_rows": 465,
+  "outcome_counts": {
+    "availability_unknown": 2731,
+    "observed_entry": 240,
+    "observed_nonentry": 225
+  },
+  "binary_outcome_counts": {
+    "1": 240,
+    "0": 225
+  },
+  "outcomes_by_work": {
+    "tmdb-112836-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-123349-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-127529-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-135155-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-135238-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-136283-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-137040-s1": {
+      "count": 93,
+      "sum": 65
+    },
+    "tmdb-139547-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-156484-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-156888-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-194797-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-196474-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-202783-s1": {
+      "count": 93,
+      "sum": 19
+    },
+    "tmdb-205319-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-206686-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-208825-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-209110-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-217553-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-219246-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-219652-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-223329-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-224414-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-224819-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-226527-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-228689-s1": {
+      "count": 93,
+      "sum": 46
+    },
+    "tmdb-229958-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-230777-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-232766-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-233686-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-238084-s1": {
+      "count": 93,
+      "sum": 20
+    },
+    "tmdb-238458-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-243964-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-271885-s1": {
+      "count": 0,
+      "sum": 0
+    },
+    "tmdb-99966-s1": {
+      "count": 93,
+      "sum": 90
+    }
+  },
+  "current_local_title_observations": 15,
+  "historical_verified_titles": 0,
+  "raw_inputs_unchanged": true,
+  "input_sha256": {
+    "portfolio_integration\\data\\master_review.csv": "9f47317ce08849c15dfc5f72ac81f9786d1be53b8d730da116187eb9e02f44c7",
+    "portfolio_integration\\data\\countries.csv": "771ffe59b2e4af53eb605a2fc4725a45fcc3c70f26d6b2308ed64756cc58584a",
+    "portfolio_integration\\data\\charts_tv.csv": "ffad61be76b99fea4e45b1073c3557bd405f10002af112f5cb10c6c77bda5dc7",
+    "portfolio_integration\\data\\country_controls_review.csv": "15656ce1da5a13c76a19ac73e91a0ae9ab7bcfa071dbc0e3a317e4bc87ef9eaa",
+    "portfolio_integration\\data\\work_controls_review.csv": "966b85c4daa33bc4066b4c1c465af4b991055379ad3d74a9639af30ebb987968",
+    "portfolio_integration\\config.json": "6a5c454d0199a519ee5c5def482b2a70518af4cab4e24d4bd45994308b67121a",
+    "portfolio_integration\\evidence\\official_verification_2026-09-06.json": "4dc5615ede06868f1cdf736ed4d315ce358f68a726de67c72662bfb97d4cab40"
+  },
+  "model": {
+    "model_status": "blocked_missing_research_inputs",
+    "reason": "모형 적합 가능한 완전 관측값이 없습니다. 현지 제목 검증과 통제변수를 확인하세요.",
+    "model_rows": 0
+  },
+  "remaining": [
+    "Verify all remaining candidates and find titles missing from chart-hit legacy population.",
+    "Adjudicate production-original versus exclusive-licensed series definition.",
+    "Expand historical availability and exact chart mappings beyond five works.",
+    "Find launch-period country-localized titles; current catalog evidence is not automatically historical evidence.",
+    "Define and source pre-release country user counts, franchise, actor and director recognition.",
+    "Verify Hofstede reference dates."
+  ],
+  "warning": "Metadata eligibility is not final sample approval; no population completeness or causal claims. Current titles are not promoted to historical verification. Zero means observed nonentry only with complete charts and reviewed mapping."
+}

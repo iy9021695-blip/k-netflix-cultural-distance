@@ -1,0 +1,4 @@
+work_id,tmdb_id,season_number,tmdb_english_title,tmdb_ko_name,netflix_release_date,is_netflix_original,is_korean_drama,eligibility_source,release_date_source,availability_scope,chart_mapping_verified,chart_mapping_source
+alpha,1,1,Alpha,가상 알파,2022-01-07,1,1,synthetic:eligibility,synthetic:release,global,1,synthetic:chart-review
+beta,2,1,Beta,가상 베타,2022-01-07,1,1,synthetic:eligibility,synthetic:release,global,1,synthetic:chart-review
+gamma,3,1,Gamma,가상 감마,2025-12-31,1,1,synthetic:eligibility,synthetic:release,global,1,synthetic:chart-review

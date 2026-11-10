@@ -1,0 +1,122 @@
+[
+  {
+    "file": "2026-01-07_global_weekly.xlsx",
+    "path": "<source>/2026-01-07_global_weekly.xlsx",
+    "role": "weekly_chart_source",
+    "bytes": 15898682,
+    "status": "available",
+    "sha256": "936ccb6270cabe23f12928db20662dfae5c529e694fdd95cdfbb9dc37a474f1e"
+  },
+  {
+    "file": "AI Nuance in Translation.pptx",
+    "path": "<source>/AI Nuance in Translation.pptx",
+    "role": "reference_document",
+    "bytes": 5167243,
+    "status": "onedrive_online_only",
+    "sha256": null
+  },
+  {
+    "file": "build_cultural_distance.py",
+    "path": "<source>/build_cultural_distance.py",
+    "role": "legacy_distance_method_reference",
+    "bytes": 7958,
+    "status": "available",
+    "sha256": "162c9c941cd53aaf195949513f7dd990861c64c563133dd6eab055e24f16fbc2"
+  },
+  {
+    "file": "cultural_distance_by_country.csv",
+    "path": "<source>/cultural_distance_by_country.csv",
+    "role": "legacy_distance_validation",
+    "bytes": 11437,
+    "status": "available",
+    "sha256": "fde059c15361eae8e2a6334ae76e5c63f1f8fb95bd62c3e835aab05db6a52116"
+  },
+  {
+    "file": "h2_cultural_distance.R",
+    "path": "<source>/h2_cultural_distance.R",
+    "role": "legacy_top5_model_reference",
+    "bytes": 9701,
+    "status": "available",
+    "sha256": "4331efda25f6d987b17b2f1dc6dd5f8286877f01d442285c1ec8d17e6ab82308"
+  },
+  {
+    "file": "Hofstedes Dimensions Data.csv",
+    "path": "<source>/Hofstedes Dimensions Data.csv",
+    "role": "cultural_dimensions_source",
+    "bytes": 15500,
+    "status": "available",
+    "sha256": "bd58942315c8a7f2289e2c3498fa2dd3eac1f98a976d0c01bbf733340febb3f6"
+  },
+  {
+    "file": "k_netflix_originals.py",
+    "path": "<source>/k_netflix_originals.py",
+    "role": "legacy_collector_reference",
+    "bytes": 40857,
+    "status": "available",
+    "sha256": "6a7e7affa7eeae2b6b03e5498b5504b46e17b54e496474159a4e961ff381da4d"
+  },
+  {
+    "file": "k_originals_final_with_korean_title.csv",
+    "path": "<source>/k_originals_final_with_korean_title.csv",
+    "role": "legacy_snapshot",
+    "bytes": 978228,
+    "status": "available",
+    "sha256": "f86466fcef1691b5c9e59fd7109a4fd85bcc01b28c1cea8636419f6109d274e3"
+  },
+  {
+    "file": "k_originals_full.csv",
+    "path": "<source>/k_originals_full.csv",
+    "role": "legacy_snapshot",
+    "bytes": 1077050,
+    "status": "available",
+    "sha256": "3676f0488ada443b0ba82115ac5ff6154bc3994a9330fb4fe98b098ca17a6866"
+  },
+  {
+    "file": "R_final_exam.docx",
+    "path": "<source>/R_final_exam.docx",
+    "role": "reference_document",
+    "bytes": 13058,
+    "status": "available",
+    "sha256": "a58e00a659aadd1ae72d54e843c35ba7d00d2f25dee80a31da6a8e9d117381e5"
+  },
+  {
+    "file": "smoke_gpt.csv",
+    "path": "<source>/smoke_gpt.csv",
+    "role": "legacy_snapshot",
+    "bytes": 78949,
+    "status": "available",
+    "sha256": "7b8af13733436dce5f1351c056764dadb3afebb664c69c0845f9441c492042c4"
+  },
+  {
+    "file": "smoke_luna.csv",
+    "path": "<source>/smoke_luna.csv",
+    "role": "legacy_snapshot",
+    "bytes": 97803,
+    "status": "available",
+    "sha256": "d23b321cd1129ee96e1a3255f7030ce450cafee3f5d5ccb17e2f8a74a9e08f16"
+  },
+  {
+    "file": "smoke_test.csv",
+    "path": "<source>/smoke_test.csv",
+    "role": "legacy_snapshot",
+    "bytes": 174156,
+    "status": "available",
+    "sha256": "27705bcf9bf595b54e04b61fadfb90359e56bd4593de53fb62d9fc565963e6bf"
+  },
+  {
+    "file": "영통계 보고서(이요한)(1).docx",
+    "path": "<source>/영통계 보고서(이요한)(1).docx",
+    "role": "reference_document",
+    "bytes": 245244,
+    "status": "available",
+    "sha256": "7d52d37c55b9aa85103cdd95569634d0b62c0df14c4342392cd624f785aa3523"
+  },
+  {
+    "file": "영통계 보고서(이요한).docx",
+    "path": "<source>/영통계 보고서(이요한).docx",
+    "role": "reference_document",
+    "bytes": 202257,
+    "status": "available",
+    "sha256": "c859bc0468d2e81f1a284ac9b65d503e331ef2e8292d6ed15f7c0c92e9a9401e"
+  }
+]
